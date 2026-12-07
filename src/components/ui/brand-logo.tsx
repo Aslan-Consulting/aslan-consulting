@@ -7,12 +7,14 @@ type BrandLogoProps = {
   className?: string;
   priority?: boolean;
   markClassName?: string;
+  wordmarkClassName?: string;
 };
 
 export function BrandLogo({
   className = "",
   priority = false,
   markClassName = "h-11 w-11",
+  wordmarkClassName = "",
 }: BrandLogoProps) {
   return (
     <span className={`inline-flex items-center gap-3 ${className}`.trim()}>
@@ -26,7 +28,7 @@ export function BrandLogo({
         sizes="44px"
         className={`shrink-0 object-contain ${markClassName}`.trim()}
       />
-      <span className="text-[1.05rem] font-semibold tracking-tight text-current sm:text-lg">
+      <span className={`text-[1.05rem] font-semibold tracking-tight text-current sm:text-lg ${wordmarkClassName}`.trim()}>
         Testing Explained
       </span>
     </span>

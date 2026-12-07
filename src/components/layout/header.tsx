@@ -24,9 +24,9 @@ export function Header() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-gold bg-pine text-cream">
-      <Container className="flex h-16 items-center justify-between gap-4">
+      <Container className="flex h-16 items-center justify-between gap-2 sm:gap-4">
         <Link href="/" className={`flex h-full shrink-0 items-center rounded-lg ${focus}`} aria-label="Testing Explained">
-          <BrandLogo priority />
+          <BrandLogo priority wordmarkClassName="hidden min-[380px]:inline" />
         </Link>
 
         <nav className="hidden items-center gap-5 lg:flex" aria-label="Primary">
@@ -42,8 +42,9 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <ButtonLink href="/#audit" variant="on-dark" className="px-3 py-2 sm:px-5 sm:py-2.5">
-            Free AI Test Audit
+          <ButtonLink href="/#audit" variant="on-dark" className="px-3 py-2 whitespace-nowrap sm:px-5 sm:py-2.5">
+            <span className="sm:hidden">Free Audit</span>
+            <span className="hidden sm:inline">Free AI Test Audit</span>
           </ButtonLink>
           <button
             type="button"
