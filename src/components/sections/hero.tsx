@@ -16,11 +16,7 @@ export function Hero() {
       <Container className="relative py-4 md:py-10 lg:py-12">
         <div className="grid items-center gap-5 lg:grid-cols-[minmax(0,1.12fr)_minmax(17rem,0.78fr)] lg:gap-12">
           <Reveal>
-            <p className="flex items-center gap-2 text-xs font-semibold tracking-[0.14em] text-pine uppercase">
-              <span aria-hidden className="h-1.5 w-1.5 rotate-45 bg-gold" />
-              Testing Explained
-            </p>
-            <h1 className="mt-2 max-w-xl text-[2.15rem] font-bold leading-[0.98] tracking-[-0.045em] text-pine sm:text-5xl md:mt-3 lg:text-[3.35rem]">
+            <h1 className="max-w-xl text-[2.15rem] font-bold leading-[0.98] tracking-[-0.045em] text-pine sm:text-5xl lg:text-[3.35rem]">
               Ship without hiring a QA team.
             </h1>
             <p className="mt-3 max-w-xl text-base leading-relaxed text-pine sm:text-lg md:mt-4">
