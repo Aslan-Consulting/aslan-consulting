@@ -8,6 +8,7 @@ export const site = {
     "Boutique QA and SDET firm for engineering directors. We design centralized Playwright architectures and staff distributed pods so product orgs ship with a flake SLO, not a hope.",
   email: "majdaslan4@gmail.com",
   instagram: "https://www.instagram.com/testingexplained",
+  linkedin: "https://www.linkedin.com/company/testing-explained",
 } as const;
 
 export const nav = [

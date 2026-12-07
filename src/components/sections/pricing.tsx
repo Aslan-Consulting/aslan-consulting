@@ -58,7 +58,7 @@ export function Pricing() {
                   : "border border-pine/25 bg-card text-pine"
               }`}
             >
-              <div className="flex items-start justify-between gap-4">
+              <div className="flex items-center justify-between gap-4">
                 <div>
                   <h3 className="text-xl font-semibold tracking-tight">
                     {tier.name}
@@ -72,7 +72,7 @@ export function Pricing() {
                   </p>
                 </div>
                 {tier.featured ? (
-                  <span className="rounded-full bg-cream px-2.5 py-1 text-[0.7rem] font-medium tracking-wide text-pine">
+                  <span className="shrink-0 rounded-full bg-cream px-2.5 py-1 text-[0.7rem] font-medium tracking-wide whitespace-nowrap text-pine">
                     Most orgs keep this
                   </span>
                 ) : null}

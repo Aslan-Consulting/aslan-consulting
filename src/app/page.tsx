@@ -23,7 +23,6 @@ export default function Home() {
       <SectionDivider />
       <Approach />
       <SectionDivider />
-      <SectionDivider />
       <Pricing />
       <SectionDivider />
       <Faq />

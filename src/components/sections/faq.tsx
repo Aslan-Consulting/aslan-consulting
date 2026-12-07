@@ -4,30 +4,29 @@ import { SectionHeading } from "@/components/ui/section-heading";
 
 const faqs = [
   {
-    question: "Why not just hire in-house?",
-    // TODO: Review. The site describes a handoff runbook and separately scoped pods, not a direct hiring comparison.
+    question: "Is the audit really free?",
     answer:
-      "Setup ends with a handoff runbook so your staff engineers own the platform. Pods are additional capacity against that same system, scoped separately, when you need it.",
+      "Yes. You send your app or repo, we run the AI pipeline on it, and you get a written report: what we would automate first, what it would catch, and what setup and ownership would cost. No call required, and the report is yours either way.",
+  },
+  {
+    question: "Why not just hire in-house?",
+    answer:
+      "Hiring one senior SDET takes months and costs a full salary before they write a single test. Setup is a fixed one-time engagement, ownership is one monthly price, and setup ends with a handoff runbook — you can stop there and run the system yourselves.",
   },
   {
     question: "Does this work if we use Cypress?",
-    // TODO: Review. Cypress is a discovery-form option. The site does not describe a Cypress migration offer.
     answer:
-      "The platform we stand up is Playwright. If Cypress is what you run today, that is where the audit starts.",
+      "The system we install is Playwright. If Cypress is what you run today, that is where the audit starts — the report shows what a Playwright system would cover and what switching would take.",
   },
   {
     question: "How fast do we see results?",
     answer:
-      "Framework Setup is a one-time engagement, typically 3–5 weeks, at $5K–$10K. The site does not promise a result date beyond that window.",
+      "Your first suite goes live during setup, typically inside the 3–5 week window, on your core flows. Coverage grows from there under ownership.",
   },
   {
     question: "What happens after setup?",
     answer:
-      "Platform Ownership is $2.5K–$3.5K per month after setup, month-to-month after the first 30 days. SDET pods are scoped separately against the same platform.",
-  },
-  {
-    question: "How are SDET pods priced?",
-    answer: "Priced after the audit.",
+      "Platform Ownership: the AI keeps generating, healing, and triaging tests as you ship, and a lead SDET reviews its work weekly. $2.5K–$3.5K per month, month-to-month after the first 30 days.",
   },
 ] as const;
 
@@ -36,7 +35,7 @@ export function Faq() {
     <section id="faq" className="scroll-mt-24 bg-cream py-3 md:py-10">
       <Container>
         <Reveal>
-          <SectionHeading kicker="FAQ" title="Questions directors ask before the call." />
+          <SectionHeading kicker="FAQ" title="Questions, answered straight." />
           <div className="mt-4 divide-y divide-pine/20 rounded-xl border border-pine/25 bg-card shadow-[0_8px_24px_rgb(8_48_32/0.08)] md:mt-6">
             {faqs.map((item) => (
               <details key={item.question} className="group px-5 py-3 sm:px-6">

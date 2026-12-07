@@ -8,25 +8,25 @@ import { SectionHeading } from "@/components/ui/section-heading";
 const steps = [
   {
     index: "01",
-    title: "Audit the real constraint",
-    body: "We read the pipeline, the flake report, and the merge queue — not a slide about 'quality culture.' You get a written diagnosis of architecture debt vs. staffing debt.",
+    title: "Start with the free audit",
+    body: "You send your app or repo. We run the AI pipeline on it and return a written report: what we would automate first, what it would catch, and what it costs. No call required.",
   },
   {
     index: "02",
-    title: "Stand up the platform",
-    body: "Fixtures, auth, reporting, and CI contracts land as a shared system. Squads stop inventing private helpers. This is the setup retainer.",
+    title: "Setup: the system goes in",
+    body: "Over 3–5 weeks we install the architecture and the AI pipeline in your CI, and your first suite goes live on your core flows — every line of it reviewed by a lead SDET.",
   },
   {
     index: "03",
-    title: "Staff pods against it",
-    body: "Distributed SDET capacity runs on the platform we just made non-optional. Ownership stays with Testing Explained or transfers with a runbook — your call.",
+    title: "Ownership: it stays current",
+    body: "As you ship, the AI keeps generating, healing, and triaging tests. A lead SDET reviews its work weekly, and you get the numbers every month.",
   },
 ];
 
 function ProcessDiagram({ active }: { active: number }) {
   return (
     <div className="rounded-xl border border-pine/25 bg-card px-5 py-3 shadow-[0_8px_24px_rgb(8_48_32/0.08)] md:p-5" aria-hidden>
-      <p className="text-xs font-semibold tracking-[0.14em] text-pine uppercase">Platform path</p>
+      <p className="text-xs font-semibold tracking-[0.14em] text-pine uppercase">The path</p>
       <ol className="mt-4 space-y-2 md:mt-6 md:space-y-4">
         {steps.map((step, index) => {
           const built = index <= active;
@@ -64,8 +64,8 @@ export function Approach() {
         <Reveal>
           <SectionHeading
             kicker="How it works"
-            title="How a director should buy quality work."
-            description="Short discovery. Written architecture. Then either a standing platform, embedded pods, or both. No retainers that exist to 'stay in the mix.'"
+            title="Audit first. Pay when you've seen it work."
+            description="You see the system's work on your own codebase before any engagement starts — the audit is free, and the report is yours either way."
           />
           <div className="mt-4 rounded-2xl border border-pine/20 bg-card px-3 py-2 md:mt-6 md:p-4">
             <div className="flex flex-col gap-2 lg:flex-row lg:items-stretch lg:gap-4">
