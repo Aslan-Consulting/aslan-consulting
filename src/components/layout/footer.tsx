@@ -24,10 +24,11 @@ export function Footer() {
                 <circle cx="17.2" cy="6.8" r="0.9" fill="currentColor" />
               </svg>
             </a>
-            {/* TODO: Replace with Testing Explained LinkedIn Page URL when the page is created. */}
             <a
-              href="#"
-              aria-label="Testing Explained on LinkedIn (coming soon)"
+              href={site.linkedin}
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Testing Explained on LinkedIn"
               className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-gold text-cream transition-colors hover:text-gold focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-pine"
             >
               <svg viewBox="0 0 24 24" className="h-5 w-5" fill="currentColor" aria-hidden>

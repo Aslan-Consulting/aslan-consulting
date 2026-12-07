@@ -1,8 +1,6 @@
 import { About } from "@/components/sections/about";
 import { Audit } from "@/components/sections/audit";
 import { Approach } from "@/components/sections/approach";
-import { BuiltOn } from "@/components/sections/built-on";
-import { CaseVisual } from "@/components/sections/case-visual";
 import { Discovery } from "@/components/sections/discovery";
 import { Faq } from "@/components/sections/faq";
 import { FlakeCalculator } from "@/components/sections/flake-calculator";
@@ -21,13 +19,9 @@ export default function Home() {
       <SectionDivider />
       <About />
       <SectionDivider />
-      <CaseVisual />
-      <SectionDivider />
       <FlakeCalculator />
       <SectionDivider />
       <Approach />
-      <SectionDivider />
-      <BuiltOn />
       <SectionDivider />
       <Pricing />
       <SectionDivider />
