@@ -1,7 +1,7 @@
 export const site = {
   name: "Testing Explained",
   legalName: "Aslan Consulting LLC",
-  legalLine: "Aslan Consulting LLC d/b/a Testing Explained",
+  legalLine: "Testing Explained is a brand of Aslan Consulting LLC.",
   shortName: "Testing Explained",
   tagline: "Software testing, explained simply.",
   description:
