@@ -8,8 +8,8 @@ export function Footer() {
       <Container className="grid gap-5 py-6 sm:grid-cols-2 md:gap-8 md:py-10 lg:grid-cols-3">
         <div className="max-w-sm">
           <BrandLogo markClassName="h-12 w-12" />
-          <p className="mt-3 text-sm leading-relaxed text-cream md:mt-4">{site.legalLine}</p>
-          <p className="mt-2 text-xs text-cream md:mt-3">© 2026 {site.legalLine}. All rights reserved.</p>
+          <p className="mt-3 text-sm leading-relaxed text-cream md:mt-4">{site.tagline}</p>
+          <p className="mt-2 text-xs text-cream md:mt-3">© 2026 {site.name}. All rights reserved.</p>
           <div className="mt-4 flex items-center gap-3 md:mt-5">
             <a
               href={site.instagram}

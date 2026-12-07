@@ -23,22 +23,12 @@ export const footerQuickLinks = [
   { href: "/#how-it-works", label: "How it works" },
   { href: "/#pricing", label: "Pricing" },
   { href: "/#prompt-book", label: "Book" },
-  { href: "/#discovery", label: "Book a call" },
+  { href: "/#audit", label: "Free AI Test Audit" },
 ] as const;
 
 export const legalLinks = [
   { href: "/privacy", label: "Privacy Policy" },
   { href: "/terms", label: "Terms of Service" },
-] as const;
-
-export const roles = [
-  "VP Engineering",
-  "Engineering Director",
-  "Head of QA / QA Lead",
-  "Director of Quality",
-  "CTO",
-  "Staff / Principal Engineer",
-  "Other",
 ] as const;
 
 export const teamSizes = [
@@ -49,19 +39,3 @@ export const teamSizes = [
   "100+",
 ] as const;
 
-export const stacks = [
-  "Playwright",
-  "Cypress",
-  "Selenium",
-  "WebdriverIO",
-  "Jest / Vitest",
-  "Other",
-] as const;
-
-export const timeWindows = [
-  "This week, mornings (US Eastern)",
-  "This week, afternoons (US Eastern)",
-  "Next week",
-  "Two weeks out",
-  "Async — send a calendar hold",
-] as const;

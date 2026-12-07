@@ -2,8 +2,6 @@ import { ButtonLink } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { Reveal } from "@/components/ui/reveal";
 
-const credentials = ["Lead SDET", "10 years in test automation", "Playwright focus"] as const;
-
 const tests = [
   { name: "Shared auth holds across the suite", state: "Pass" },
   { name: "Smoke gate on the pull request", state: "Pass" },
@@ -61,17 +59,6 @@ export function Hero() {
             </figure>
           </Reveal>
         </div>
-
-        <Reveal>
-          <ul className="mt-5 flex flex-col gap-3 border-t border-pine/15 pt-4 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-6 sm:gap-y-2 md:mt-8 md:pt-5">
-            {credentials.map((fact) => (
-              <li key={fact} className="flex items-center gap-2 text-sm font-semibold tracking-tight text-pine sm:text-base">
-                <span aria-hidden className="h-1.5 w-1.5 shrink-0 rotate-45 bg-gold" />
-                {fact}
-              </li>
-            ))}
-          </ul>
-        </Reveal>
       </Container>
     </section>
   );
