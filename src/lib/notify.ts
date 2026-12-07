@@ -1,4 +1,4 @@
-import type { DiscoveryPayload } from "./validation";
+import type { AuditPayload, DiscoveryPayload } from "./validation";
 
 function readEmailConfig(): { apiKey: string; to: string; from: string } | undefined {
   const apiKey = process.env.RESEND_API_KEY?.trim();
@@ -71,6 +71,27 @@ export async function notifyLeadByEmail(payload: DiscoveryPayload): Promise<bool
       text,
     },
     "discovery",
+  );
+}
+
+export async function notifyAuditByEmail(payload: AuditPayload): Promise<boolean> {
+  const text = [
+    `Name: ${payload.name}`,
+    `Email: ${payload.email}`,
+    `Company: ${payload.company}`,
+    `App / repo: ${payload.appUrl}`,
+    `Engineering team size: ${payload.teamSize}`,
+    "",
+    "Requested a free AI Test Audit from testingexplained.com.",
+  ].join("\n");
+
+  return sendWithResend(
+    {
+      subject: `AI Test Audit request — ${payload.company}`,
+      text,
+      replyTo: payload.email,
+    },
+    "audit",
   );
 }
 
