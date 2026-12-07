@@ -6,62 +6,40 @@ import { SectionHeading } from "@/components/ui/section-heading";
 const services = [
   {
     index: "01",
-    tag: "Playwright",
-    title: "Playwright test architecture",
-    lead: "One system of record for fixtures, auth, traces, and reporting — not a suite per squad.",
+    tag: "The AI system",
+    title: "What the AI does",
+    lead: "The repetitive 90% of test automation, running in your repo and your CI.",
     outcomes: [
-      "Layered page objects and test IDs that survive product redesigns",
-      "Shared auth, seed, and environment contracts instead of copy-paste helpers",
-      "Parallelization mapped to CI budget, with traces you can actually debug",
-      "A documented ownership model so the framework does not fork in Q3",
+      "Generates test cases from tickets, requirements, and user flows",
+      "Writes and updates the Playwright test code",
+      "Self-heals broken locators when the UI changes",
+      "Triages every CI failure: real bug, flake, or automation issue",
+      "Quarantines flaky tests and files the evidence",
+      "Weekly coverage and flake report — numbers, not narrative",
     ],
   },
   {
     index: "02",
-    tag: "CI / CD",
-    title: "CI/CD pipeline integration",
-    lead: "PR gates that encode risk, not theater. Green means shippable.",
+    tag: "Human review",
+    title: "What the lead SDET does",
+    lead: "The 10% that decides whether any of it is trustworthy.",
     outcomes: [
-      "Sharding, artifact retention, and retry policy with a stated cause",
-      "Selectors for smoke vs. deep suites so merge queues stay honest",
-      "Failure taxonomy wired into Slack/Jira without becoming noise",
-      "Earlier signal in the loop — problems surface while the fix is still small",
+      "Sets the test strategy: what gets tested, and why",
+      "Reviews every AI-generated change before it lands",
+      "Tests the tests — mutation checks: would this test actually catch the bug?",
+      "Owns the release gates and the flake budget",
     ],
   },
   {
     index: "03",
-    tag: "Reliability",
-    title: "Test flakiness eradication",
-    lead: "Flake is an SLO. We put a budget, an owner, and a quarantine path on it.",
+    tag: "The result",
+    title: "What you get",
+    lead: "Coverage and confidence, without a QA hire.",
     outcomes: [
-      "Root-cause classes: race, environment, selector, data, third-party",
-      "Deterministic waits and network stubs where the product is not the test",
-      "Quarantine with expiry — no eternal skipped specs",
-      "Dashboards that make flake rate a managed number, not a wish",
-    ],
-  },
-  {
-    index: "04",
-    tag: "SDET pods",
-    title: "Distributed SDET pods",
-    lead: "Embedded engineers, your backlog, our platform. Capacity without a hiring freeze.",
-    outcomes: [
-      "Pods staffed against the shared architecture, not a private toolbox",
-      "Coverage mapped to risk: money paths, auth, migrations, release trains",
-      "Knowledge transfer written into the engagement, not left as folklore",
-      "A quality function that behaves like platform engineering",
-    ],
-  },
-  {
-    index: "05",
-    tag: "Platform",
-    title: "Framework ownership",
-    lead: "We keep the platform current after the standing-up is done.",
-    outcomes: [
-      "Playwright and browser-matrix upgrades on a cadence",
-      "Pipeline health, flake tax, and office hours with your squads",
-      "Guardrails so new tests land in the architecture, not beside it",
-      "The monthly retainer is ownership, not a ticket dump",
+      "A suite that grows with your product instead of rotting",
+      "A green pipeline you can trust — green means shippable",
+      "No recruiting, onboarding, or managing a QA team",
+      "One monthly price instead of a salary",
     ],
   },
 ];
@@ -72,13 +50,13 @@ export function Services() {
       <Container>
         <Reveal>
         <SectionHeading
-          kicker="Services"
-          title="Architecture first. Capacity second."
-          description="Most QA spend goes into more tests on an unstable base. We invert that: a centralized framework, then pods that ship against it."
+          kicker="The service"
+          title="AI does the testing work. A lead SDET answers for it."
+          description="Not more headcount, and not a chatbot demo: an AI system installed in your codebase that does the repetitive work — with an expert reviewing what matters."
         />
         <div className="mt-4 grid grid-cols-1 gap-2 md:mt-6 md:gap-3 lg:grid-cols-6">
           {services.map((service, index) => {
-            const featured = index < 2;
+            const featured = services.length > 3 && index < 2;
             return (
               <Frame
                 key={service.index}

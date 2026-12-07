@@ -23,15 +23,15 @@ export function Hero() {
               Testing Explained
             </p>
             <h1 className="mt-2 max-w-xl text-[2.15rem] font-bold leading-[0.98] tracking-[-0.045em] text-pine sm:text-5xl md:mt-3 lg:text-[3.35rem]">
-              A testing system your team can own, built to ship faster with fewer flakes.
+              Ship without hiring a QA team.
             </h1>
             <p className="mt-3 max-w-xl text-base leading-relaxed text-pine sm:text-lg md:mt-4">
-              We design a single Playwright architecture your product org actually owns, then staff distributed SDET pods against it.
+              We install an AI testing system in your codebase. It writes, runs, and maintains your Playwright tests — and every change is reviewed by a lead SDET, so the tests actually catch bugs.
             </p>
             <div className="mt-4 flex flex-col items-start gap-3 sm:flex-row md:mt-6">
-              <ButtonLink href="#discovery">Book a discovery call</ButtonLink>
+              <ButtonLink href="#audit">Get a free AI Test Audit</ButtonLink>
               <ButtonLink href="#services" variant="secondary">
-                View services
+                See how it works
               </ButtonLink>
             </div>
           </Reveal>

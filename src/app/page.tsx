@@ -1,4 +1,5 @@
 import { About } from "@/components/sections/about";
+import { Audit } from "@/components/sections/audit";
 import { Approach } from "@/components/sections/approach";
 import { BuiltOn } from "@/components/sections/built-on";
 import { CaseVisual } from "@/components/sections/case-visual";
@@ -9,7 +10,6 @@ import { Hero } from "@/components/sections/hero";
 import { Pricing } from "@/components/sections/pricing";
 import { PromptBook } from "@/components/sections/prompt-book";
 import { Services } from "@/components/sections/services";
-import { Waitlist } from "@/components/sections/waitlist";
 import { SectionDivider } from "@/components/ui/section-divider";
 
 export default function Home() {
@@ -33,7 +33,7 @@ export default function Home() {
       <SectionDivider />
       <Faq />
       <SectionDivider />
-      <Waitlist />
+      <Audit />
       <SectionDivider />
       <Discovery />
       <SectionDivider />
