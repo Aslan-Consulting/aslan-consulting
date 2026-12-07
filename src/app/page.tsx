@@ -1,7 +1,6 @@
 import { About } from "@/components/sections/about";
 import { Audit } from "@/components/sections/audit";
 import { Approach } from "@/components/sections/approach";
-import { Discovery } from "@/components/sections/discovery";
 import { Faq } from "@/components/sections/faq";
 import { FlakeCalculator } from "@/components/sections/flake-calculator";
 import { Hero } from "@/components/sections/hero";
@@ -28,8 +27,6 @@ export default function Home() {
       <Faq />
       <SectionDivider />
       <Audit />
-      <SectionDivider />
-      <Discovery />
       <SectionDivider />
       <PromptBook />
       <SectionDivider />

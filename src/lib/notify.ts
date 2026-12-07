@@ -1,4 +1,4 @@
-import type { AuditPayload, DiscoveryPayload } from "./validation";
+import type { AuditPayload } from "./validation";
 
 function readEmailConfig(): { apiKey: string; to: string; from: string } | undefined {
   const apiKey = process.env.RESEND_API_KEY?.trim();
@@ -52,28 +52,6 @@ async function sendWithResend(message: OutboundEmail, logLabel: string): Promise
   }
 }
 
-export async function notifyLeadByEmail(payload: DiscoveryPayload): Promise<boolean> {
-  const text = [
-    `Name: ${payload.name}`,
-    `Email: ${payload.email}`,
-    `Company: ${payload.company}`,
-    `Role: ${payload.role}`,
-    `Org size: ${payload.teamSize}`,
-    `Stack: ${payload.stack.join(", ")}`,
-    `Window: ${payload.preferredTime}`,
-    "",
-    payload.challenge,
-  ].join("\n");
-
-  return sendWithResend(
-    {
-      subject: `Discovery lead — ${payload.company}`,
-      text,
-    },
-    "discovery",
-  );
-}
-
 export async function notifyAuditByEmail(payload: AuditPayload): Promise<boolean> {
   const text = [
     `Name: ${payload.name}`,
@@ -95,13 +73,3 @@ export async function notifyAuditByEmail(payload: AuditPayload): Promise<boolean
   );
 }
 
-export async function notifyWaitlistByEmail(email: string): Promise<boolean> {
-  return sendWithResend(
-    {
-      subject: `Consulting waitlist — ${email}`,
-      replyTo: email,
-      text: ["New consulting waitlist signup.", "", `Email: ${email}`].join("\n"),
-    },
-    "waitlist",
-  );
-}

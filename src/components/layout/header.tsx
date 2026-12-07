@@ -42,8 +42,8 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <ButtonLink href="/#discovery" variant="on-dark" className="px-3 py-2 sm:px-5 sm:py-2.5">
-            Book a call
+          <ButtonLink href="/#audit" variant="on-dark" className="px-3 py-2 sm:px-5 sm:py-2.5">
+            Free AI Test Audit
           </ButtonLink>
           <button
             type="button"
@@ -75,8 +75,8 @@ export function Header() {
                 {item.label}
               </a>
             ))}
-            <ButtonLink href="/#discovery" variant="on-dark" className="mt-2" onClick={() => setOpen(false)}>
-              Book a call
+            <ButtonLink href="/#audit" variant="on-dark" className="mt-2" onClick={() => setOpen(false)}>
+            Free AI Test Audit
             </ButtonLink>
           </Container>
         </div>
