@@ -14,7 +14,7 @@ export function About() {
             About
           </p>
           <p className="mt-2 text-2xl font-semibold tracking-tight text-pine sm:text-3xl md:mt-3">
-            Led by a lead SDET with 10 years in test automation, focused on Playwright.
+            A one-expert practice: the person who designs your testing system is the person who reviews its work. No account managers, no hand-offs.
           </p>
         </Reveal>
       </Container>
