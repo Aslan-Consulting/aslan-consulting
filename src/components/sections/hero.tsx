@@ -24,7 +24,7 @@ export function Hero() {
             </p>
             <div className="mt-4 flex flex-col items-start gap-3 sm:flex-row md:mt-6">
               <ButtonLink href="#audit">Get a free AI Test Audit</ButtonLink>
-              <ButtonLink href="#services" variant="secondary">
+              <ButtonLink href="#how-it-works" variant="secondary">
                 See how it works
               </ButtonLink>
             </div>

@@ -26,6 +26,20 @@ function toNumber(value: string) {
 export function FlakeCalculator() {
   const [input, setInput] = useState(empty);
 
+  // Keep the field honest: on blur, pull out-of-range entries back into range
+  // so the number on screen is always the number the formula below uses.
+  function normalizeOnBlur(field: Field, raw: string) {
+    if (raw.trim() === "") return;
+    const parsed = Number(raw);
+    if (!Number.isFinite(parsed)) return;
+    let next = parsed;
+    if (next < 0) next = 0;
+    if (field === "flakeRate" && next > 100) next = 100;
+    if (String(next) !== raw) {
+      setInput((current) => ({ ...current, [field]: String(next) }));
+    }
+  }
+
   const numbers = useMemo(
     () => ({
       tests: toNumber(input.tests),
@@ -65,8 +79,14 @@ export function FlakeCalculator() {
                     onChange={(event) =>
                       setInput((current) => ({ ...current, [field.key]: event.target.value }))
                     }
+                    onBlur={(event) => normalizeOnBlur(field.key, event.target.value)}
                     className="mt-2 w-full rounded-xl border border-pine/30 bg-card px-3 py-2.5 text-sm font-normal text-pine focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pine"
                   />
+                  {field.key === "flakeRate" ? (
+                    <span className="mt-1.5 block text-xs font-normal text-pine/70">
+                      Flake rate is capped at 100%.
+                    </span>
+                  ) : null}
                 </label>
               ))}
             </div>

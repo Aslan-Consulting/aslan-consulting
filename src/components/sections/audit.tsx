@@ -86,6 +86,7 @@ export function Audit() {
                 Request received. Your audit report lands by email within 2 business days.
               </p>
             ) : (
+              <>
               <form onSubmit={onSubmit} noValidate className="flex flex-col gap-3">
                 <div>
                   <label htmlFor={`${id}-name`} className="sr-only">
@@ -148,7 +149,7 @@ export function Audit() {
                     inputMode="url"
                     value={appUrl}
                     onChange={(event) => setAppUrl(event.target.value)}
-                    placeholder="App or repo URL (e.g. github.com/your-org/your-app)"
+                    placeholder="App or repo URL (e.g. github.com/app)"
                     disabled={status === "submitting"}
                     className={inputClassName}
                   />
@@ -195,6 +196,13 @@ export function Audit() {
                   {status === "submitting" ? "Sending…" : "Request my free audit"}
                 </Button>
               </form>
+              <p className="mt-4 text-xs leading-relaxed text-pine/70">
+                Your details are only used to prepare your audit. No spam, no sharing.
+              </p>
+              <p className="mt-2 text-xs leading-relaxed text-pine/70">
+                Read-only access is fine. NDA available on request — your code stays yours.
+              </p>
+              </>
             )}
           </Frame>
         </Reveal>

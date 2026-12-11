@@ -9,6 +9,11 @@ const faqs = [
       "Yes. You send your app or repo, we run the AI pipeline on it, and you get a written report: what we would automate first, what it would catch, and what setup and ownership would cost. No call required, and the report is yours either way.",
   },
   {
+    question: "How do you handle our codebase?",
+    answer:
+      "Read-only access is fine. An NDA is available on request, and your code stays yours.",
+  },
+  {
     question: "Why not just hire in-house?",
     answer:
       "Hiring one senior SDET takes months and costs a full salary before they write a single test. Setup is a fixed one-time engagement, ownership is one monthly price, and setup ends with a handoff runbook — you can stop there and run the system yourselves.",
