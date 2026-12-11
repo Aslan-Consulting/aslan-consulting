@@ -85,6 +85,9 @@ export function FlakeCalculator() {
                         if (Number.isFinite(parsed)) {
                           if (parsed < 0) next = "0";
                           else if (field.key === "flakeRate" && parsed > 100) next = "100";
+                          // Collapse redundant leading zeros ("00" -> "0", "05" -> "5");
+                          // decimals are untouched ("0.5" keeps its form).
+                          else if (/^0\d/.test(next)) next = String(parsed);
                         }
                       }
                       setInput((current) => ({ ...current, [field.key]: next }));
