@@ -5,6 +5,13 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = {
   title: `Terms of Service — ${site.name}`,
   description: "Terms of use for the Testing Explained website and B2B consulting inquiries.",
+  alternates: { canonical: "/terms" },
+  openGraph: {
+    title: `Terms of Service — ${site.name}`,
+    description: "Terms of use for the Testing Explained website and B2B consulting inquiries.",
+    url: "/terms",
+    images: [{ url: "/og-image-v2.png", width: 1200, height: 630, alt: `Terms of Service — ${site.name}` }],
+  },
 };
 
 export default function TermsPage() {
@@ -32,7 +39,7 @@ export default function TermsPage() {
       </p>
 
       <h2>Governing jurisdiction</h2>
-      <p>Governing jurisdiction: Fairfax, Virginia.</p>
+      <p>Fairfax, Virginia.</p>
 
       <h2>Contact</h2>
       <p>

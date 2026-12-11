@@ -76,15 +76,25 @@ export function FlakeCalculator() {
                     max={field.key === "flakeRate" ? 100 : undefined}
                     step="any"
                     value={input[field.key]}
-                    onChange={(event) =>
-                      setInput((current) => ({ ...current, [field.key]: event.target.value }))
-                    }
+                    onChange={(event) => {
+                      // Clamp live, while typing, so the field and the formula
+                      // never disagree: negatives become 0, flake rate caps at 100.
+                      let next = event.target.value;
+                      if (next.trim() !== "") {
+                        const parsed = Number(next);
+                        if (Number.isFinite(parsed)) {
+                          if (parsed < 0) next = "0";
+                          else if (field.key === "flakeRate" && parsed > 100) next = "100";
+                        }
+                      }
+                      setInput((current) => ({ ...current, [field.key]: next }));
+                    }}
                     onBlur={(event) => normalizeOnBlur(field.key, event.target.value)}
                     className="mt-2 w-full rounded-xl border border-pine/30 bg-card px-3 py-2.5 text-sm font-normal text-pine focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-pine"
                   />
                   {field.key === "flakeRate" ? (
                     <span className="mt-1.5 block text-xs font-normal text-pine/70">
-                      Flake rate is capped at 100%.
+                      Flake rate is capped at 100%. Negative values count as 0.
                     </span>
                   ) : null}
                 </label>
