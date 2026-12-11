@@ -11,6 +11,7 @@ export default function TermsPage() {
   return (
     <LegalArticle title={`Terms of Service for ${site.name}`}>
       <p>{site.legalLine}</p>
+      <p>Last updated: December 10, 2026</p>
       <p>
         By using this website, you agree to these terms. If you do not agree, please
         do not use the site.

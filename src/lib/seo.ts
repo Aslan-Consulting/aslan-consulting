@@ -1,9 +1,9 @@
 export function getMetadataBase(): URL {
-  const raw = process.env.NEXT_PUBLIC_SITE_URL?.trim() || "http://localhost:3000";
+  const raw = process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://www.testingexplained.com";
   try {
     return new URL(raw);
   } catch {
-    return new URL("http://localhost:3000");
+    return new URL("https://www.testingexplained.com");
   }
 }
 

@@ -12,6 +12,7 @@ export default function PrivacyPage() {
   return (
     <LegalArticle title={`Privacy Policy for ${site.name}`}>
       <p>{site.legalLine}</p>
+      <p>Last updated: December 10, 2026</p>
       <p>
         This policy describes how {site.name} collects and uses information when you
         inquire about B2B software testing services through this website.

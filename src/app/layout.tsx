@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Geist } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import type { ReactNode } from "react";
 import { Footer } from "@/components/layout/footer";
 import { Header } from "@/components/layout/header";
@@ -16,6 +17,9 @@ export const metadata: Metadata = {
   metadataBase: getMetadataBase(),
   title: ogCopy.title,
   description: ogCopy.description,
+  alternates: {
+    canonical: "/",
+  },
   applicationName: site.name,
   keywords: [
     "Playwright",
@@ -68,6 +72,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <Header />
         {children}
         <Footer />
+        <Analytics />
       </body>
     </html>
   );
