@@ -17,9 +17,6 @@ export const metadata: Metadata = {
   metadataBase: getMetadataBase(),
   title: ogCopy.title,
   description: ogCopy.description,
-  alternates: {
-    canonical: "/",
-  },
   applicationName: site.name,
   keywords: [
     "Playwright",
@@ -51,10 +48,6 @@ export const metadata: Metadata = {
     title: ogCopy.title,
     description: ogCopy.description,
     images: ["/og-image-v2.png"],
-  },
-  robots: {
-    index: true,
-    follow: true,
   },
   icons: {
     icon: [{ url: "/icon.png", type: "image/png", sizes: "128x128" }],

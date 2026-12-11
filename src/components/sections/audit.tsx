@@ -149,7 +149,7 @@ export function Audit() {
                     inputMode="url"
                     value={appUrl}
                     onChange={(event) => setAppUrl(event.target.value)}
-                    placeholder="App or repo URL (e.g. github.com/app)"
+                    placeholder="App or repo URL"
                     disabled={status === "submitting"}
                     className={inputClassName}
                   />

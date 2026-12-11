@@ -6,6 +6,14 @@ export const metadata: Metadata = {
   title: `Privacy Policy — ${site.name}`,
   description:
     "How Testing Explained collects and uses information for scheduling consultations and B2B software testing communications.",
+  alternates: { canonical: "/privacy" },
+  openGraph: {
+    title: `Privacy Policy — ${site.name}`,
+    description:
+      "How Testing Explained collects and uses information for scheduling consultations and B2B software testing communications.",
+    url: "/privacy",
+    images: [{ url: "/og-image-v2.png", width: 1200, height: 630, alt: `Privacy Policy — ${site.name}` }],
+  },
 };
 
 export default function PrivacyPage() {
