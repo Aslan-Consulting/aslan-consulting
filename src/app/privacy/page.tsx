@@ -14,6 +14,13 @@ export const metadata: Metadata = {
     url: "/privacy",
     images: [{ url: "/og-image-v2.png", width: 1200, height: 630, alt: `Privacy Policy — ${site.name}` }],
   },
+  twitter: {
+    card: "summary_large_image",
+    title: `Privacy Policy — ${site.name}`,
+    description:
+      "How Testing Explained collects and uses information for scheduling consultations and B2B software testing communications.",
+    images: ["/og-image-v2.png"],
+  },
 };
 
 export default function PrivacyPage() {
