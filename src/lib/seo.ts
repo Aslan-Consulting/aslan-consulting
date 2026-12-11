@@ -8,7 +8,7 @@ export function getMetadataBase(): URL {
 }
 
 export const ogCopy = {
-  title: "Testing Explained | A testing system your team can own",
+  title: "Testing Explained | Ship without hiring a QA team",
   description:
-    "Testing Explained builds the Playwright test architecture your team can own, so you ship faster with fewer flakes.",
+    "We install an AI testing system in your codebase. It writes, runs, and maintains your Playwright tests — reviewed by a lead SDET, so the tests actually catch bugs.",
 } as const;
