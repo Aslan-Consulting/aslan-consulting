@@ -45,7 +45,7 @@ export function GET() {
               maxWidth: 980,
             }}
           >
-            A testing system your team can own, built to ship faster with fewer flakes.
+            Ship without hiring a QA team.
           </div>
         </div>
         <div
