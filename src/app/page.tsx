@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { About } from "@/components/sections/about";
 import { Audit } from "@/components/sections/audit";
 import { Approach } from "@/components/sections/approach";
+import { CaseStudy } from "@/components/sections/case-study";
 import { Faq } from "@/components/sections/faq";
 import { FlakeCalculator } from "@/components/sections/flake-calculator";
 import { Hero } from "@/components/sections/hero";
@@ -39,6 +40,8 @@ export default function Home() {
       <FlakeCalculator />
       <SectionDivider />
       <Approach />
+      <SectionDivider />
+      <CaseStudy />
       <SectionDivider />
       <Pricing />
       <SectionDivider />
