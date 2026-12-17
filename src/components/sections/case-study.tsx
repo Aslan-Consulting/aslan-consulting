@@ -3,7 +3,7 @@ import { Reveal } from "@/components/ui/reveal";
 import { SectionHeading } from "@/components/ui/section-heading";
 
 const stats = [
-  { value: "28", label: "Findings in one audit" },
+  { value: "29", label: "Findings in one audit" },
   { value: "7", label: "High severity" },
   { value: "1", label: "Security-critical issue" },
 ];
@@ -30,7 +30,7 @@ export function CaseStudy() {
         <Reveal>
           <SectionHeading
             kicker="Case study"
-            title="One free audit. Twenty-eight findings."
+            title="One free audit. Twenty-nine findings."
             description="An invite-only fintech web app in private beta — a small team shipping fast, with no QA function. They asked for the free audit. This is what came back."
           />
           <div className="mt-4 grid gap-2 md:mt-6 md:grid-cols-3 md:gap-4">
