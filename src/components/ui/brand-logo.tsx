@@ -28,7 +28,7 @@ export function BrandLogo({
         sizes="44px"
         className={`shrink-0 object-contain ${markClassName}`.trim()}
       />
-      <span className={`text-[1.05rem] font-semibold tracking-tight text-current sm:text-lg ${wordmarkClassName}`.trim()}>
+      <span className={`text-[0.95rem] font-semibold tracking-tight text-current min-[420px]:text-[1.05rem] sm:text-lg ${wordmarkClassName}`.trim()}>
         Testing Explained
       </span>
     </span>
